@@ -22,3 +22,4 @@ Potential Users:
         - Music hobbyists want to have a collaborative, coding based, music generation app where they can save and share their pieces.
         - Music hobbyists are looking at coding as a alternative to play music.
         - Music hobbyists want to collaborate with people in real time to jam with other people
+        - Real time streaming session might be a bit too difficult to implement.
