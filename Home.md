@@ -2,7 +2,7 @@ Welcome to the jamsession wiki!
 
 ## User Persona  
 Potential Users:  
-<img src="assets/persona_young_hobbyists.jpg" width="200">
+<img src="nonexistent_jeffrey_bloom.jpg" width="200">
 
 > Name: Jeffrey Bloom  
 > Description: Computer Science Major / Music Enthusiast / College Student  
